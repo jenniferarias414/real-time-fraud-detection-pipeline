@@ -165,3 +165,45 @@ Recommended screenshots are listed in `docs/screenshot-checklist.md`.
 ## What This Project Demonstrates
 
 This project demonstrates the ability to translate a business problem into a modern data engineering architecture using streaming ingestion, real-time processing, event-driven actions, governed lake storage, compliance controls, and analytics-ready data design.
+
+---
+
+## Screenshots
+
+---
+
+### Project Structure
+
+This project is organized into documentation, sample data, Python proof-of-concept code, Terraform infrastructure files, screenshots, and a business-facing case study.
+
+![Project structure](screenshots/01-repo-structure.png)
+
+### Local Pipeline Run
+
+The local proof of concept validates sample JSON transactions, masks sensitive fields, applies a basic fraud score, and routes each transaction to `ALLOW`, `REVIEW`, or `BLOCK`.
+
+![Terminal run showing successful pipeline execution](screenshots/03-terminal-run.png)
+
+### Scored Transaction Output
+
+The scored output includes masked transaction records with a calculated `fraud_score`.
+
+![Scored transaction output](screenshots/04-scored-output.png)
+
+### Audit and Decision Output
+
+The audit output preserves the decision, destination, reason, and simple lineage metadata for each transaction.
+
+![Audit output with fraud decisions and lineage](screenshots/05-audit-output.png)
+
+### Terraform Validation
+
+The Terraform skeleton was formatted and validated successfully, showing that the infrastructure-as-code files are syntactically valid.
+
+![Terraform validate output](screenshots/06-terraform-validate.png)
+
+### GitHub Repository
+
+The project is published as a GitHub repository with Python code, Terraform files, architecture documentation, and a case study.
+
+![GitHub repository page](screenshots/07-github-repo.png)
